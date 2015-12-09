@@ -1,0 +1,2 @@
+- Intégrer les éléments permettant de gérer le Wifi avec le WPA et non seulement le WEP
+- Créer un « daemon » lançant automatiquement le logiciel de control du grabber et le relançant tout aussi automatiquement en cas de plantage. 
