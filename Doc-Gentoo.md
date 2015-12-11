@@ -8,4 +8,4 @@ nmcli -f NAME con status # --> NOM : NAME CONNECTION
 
 nmcli con list # --> ALL NOM and TYPE CONNECTION
 
-nmcli con list id "NEUF_D918" # --> NOM and TYPE CONNECTION
+nmcli con list id "NEUF_D918" # --> ALL INFORMATION
