@@ -2,3 +2,6 @@
 
 
 [http://crunchbang.org/forums/viewtopic.php?id=26857](http://crunchbang.org/forums/viewtopic.php?id=26857)
+
+
+nmcli -f NAME con status # --> NOM : NAME CONNECTION
