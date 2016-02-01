@@ -1,7 +1,8 @@
 Welcome to the HDC wiki!
 
+Note : aucun paquet supplémentaire n'est à installer
 
-Requis :+1: 
+Requis : 2 commands, 4 fichiers
 
 - rc-update add wificheck default
 - rc-update add grabber-start default
