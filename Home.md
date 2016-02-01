@@ -4,9 +4,6 @@ Note : aucun paquet supplémentaire n'est à installer
 
 Requis : 2 commands, 4 fichiers
 
-- rc-update add wificheck default
-- rc-update add grabber-start default
-
 **ROOT**
 
 ***
@@ -24,4 +21,9 @@ des logs sont crées ou non en fonction de la presence de /root/disableLogs
 /etc/init.d/grabber-start
 /etc/init.d/wificheck
 
+** RC UPDATE **
 
+***
+
+- rc-update add wificheck default
+- rc-update add grabber-start default
