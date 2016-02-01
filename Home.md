@@ -21,7 +21,7 @@ des logs sont crées ou non en fonction de la presence de /root/disableLogs
 /etc/init.d/grabber-start
 /etc/init.d/wificheck
 
-** RC UPDATE **
+**RC UPDATE**
 
 ***
 
