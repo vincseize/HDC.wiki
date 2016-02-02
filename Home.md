@@ -45,3 +45,8 @@ modules="wpa_supplicant"
 keymap="fr"
 windowkeys="YES"
 fix_euro="YES"
+
+
+conf wifi :+1: 
+
+wpa_lci
