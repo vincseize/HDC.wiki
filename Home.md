@@ -35,15 +35,25 @@ des logs sont crées ou non en fonction de la presence de /root/disableLogs
 _donc normalement pris en compte_ ( https://wiki.gentoo.org/wiki/Network_management_using_DHCPCD )
 
 dans doc doc_installHC.txt line 72
+
 /etc/fstab
+
 /dev/sda1 / ext4 noatime,discard 0 1
+
 /etc/conf.d/net
+
 config_enp4s0=("dhcp")
+
 config_wlp1s0=("dhcp")
+
 modules="wpa_supplicant"
+
 /etc/conf.d/keymaps
+
 keymap="fr"
+
 windowkeys="YES"
+
 fix_euro="YES"
 
 
