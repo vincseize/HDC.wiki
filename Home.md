@@ -32,9 +32,9 @@ des logs sont crées ou non en fonction de la presence de /root/disableLogs
 
 ***
 
-_donc normalement pris en compte ( https://wiki.gentoo.org/wiki/Network_management_using_DHCPCD )_
+_donc normalement pris en compte ( https://wiki.gentoo.org/wiki/Network_management_using_DHCPCD )
 
-_dans doc doc_installHC.txt line 72_
+dans doc doc_installHC.txt line 72_
 
 /etc/fstab
 
