@@ -1,15 +1,16 @@
 Welcome to the HDC wiki!
 
-Note : aucun paquet supplémentaire n'est à installer
+Note :un paquet supplémentaire à installer
 
-Requis : 2 commands, 4 fichiers, virer l ancien grabber dans init.d
+emerge --ask sys-apps/ifplugd
+
+Requis : 2 commands, 2 fichiers, virer l ancien grabber dans init.d
 
 **ROOT**
 
 ***
 
 /root/grabber_start.sh
-/root/wificheck.sh
 /root/disableLogs ( optional )
 
 des logs sont crées ou non en fonction de la presence de /root/disableLogs
@@ -19,13 +20,11 @@ des logs sont crées ou non en fonction de la presence de /root/disableLogs
 ***
 
 /etc/init.d/grabber-start
-/etc/init.d/wificheck
 
 **RC UPDATE**
 
 ***
 
-- rc-update add wificheck default
 - rc-update add grabber-start default
 
 **WIFI WEP WAP2 Manager**
