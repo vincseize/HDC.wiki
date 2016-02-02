@@ -2,7 +2,7 @@ Welcome to the HDC wiki!
 
 Note : aucun paquet supplémentaire n'est à installer
 
-Requis : 2 commands, 4 fichiers
+Requis : 2 commands, 4 fichiers, virer l ancien grabber dans init.d
 
 **ROOT**
 
