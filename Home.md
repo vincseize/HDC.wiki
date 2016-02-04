@@ -2,7 +2,7 @@ Welcome to the HDC wiki!
 
 Note :un paquet supplémentaire à installer
 
-emerge --ask sys-apps/ifplugd
+emerge --ask sys-apps/ifplugd ( optional )
 
 Requis : 2 commands, 2 fichiers, virer l ancien grabber dans init.d
 
