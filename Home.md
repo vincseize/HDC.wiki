@@ -39,7 +39,9 @@ des logs sont crées ou non en fonction de la presence de /root/disableLogs
 
 ***
 
-_donc normalement pris en compte ( https://wiki.gentoo.org/wiki/Network_management_using_DHCPCD )
+_donc normalement pris en compte 
+
+( https://wiki.gentoo.org/wiki/Network_management_using_DHCPCD )
 
 dans doc doc_installHC.txt line 72_
 
