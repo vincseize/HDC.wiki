@@ -39,7 +39,7 @@ des logs sont crées ou non en fonction de la presence de /root/disableLogs
 
 ***
 
-_donc normalement pris en compte 
+Normalement pris en compte 
 
 ( https://wiki.gentoo.org/wiki/Network_management_using_DHCPCD )
 
