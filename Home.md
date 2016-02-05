@@ -6,6 +6,8 @@ emerge --ask sys-apps/ifplugd ( optional )
 
 Requis : 2 commands, 2 fichiers, virer l ancien grabber dans init.d
 
+***
+
 **ROOT**
 
 ***
@@ -15,11 +17,15 @@ Requis : 2 commands, 2 fichiers, virer l ancien grabber dans init.d
 
 des logs sont crées ou non en fonction de la presence de /root/disableLogs
 
+***
+
 **ETC/INIT.D**
 
 ***
 
 /etc/init.d/grabber-start
+
+***
 
 **RC UPDATE**
 
@@ -59,6 +65,9 @@ fix_euro="YES"
 conf wifi :+1: 
 
 wpa_lci
+
+
+***
 
 
 **BACKUP**
