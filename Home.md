@@ -78,6 +78,6 @@ wpa_lci
 
 [vincseize.net/_FTP/HC_backup.tar.gz](vincseize.net/_FTP/HC_backup.tar.gz)
 
-Dossiers archivés :
+Dossiers archivés 340 Mo :
 
 bin boot etc home lib lib32 lib64 opt root sbin tmp var
