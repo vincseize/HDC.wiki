@@ -78,9 +78,9 @@ wpa_lci
 
 ***
 
-dd if=/dev/olddrive of=/dev/newdrive conv=noerror,sync
+**dd if=/dev/olddrive of=/dev/newdrive conv=noerror,sync**
 
-_if you have some badsectors, you can use also dd_rescue_
+_if you have some badsectors, you can use also **dd_rescue**_
 
 _noerror makes it continue on errors, sync will cause regions that can not be read on olddrive (bad sectors) to be skipped on newdrive as well so the data stays in the same place._
 
