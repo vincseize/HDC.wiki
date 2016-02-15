@@ -39,7 +39,7 @@ des logs sont crées ou non en fonction de la presence de /root/disableLogs
 
 ***
 
-Normalement pris en compte 
+Normalement pris en compte dans l'install de Sylvain
 
 ( https://wiki.gentoo.org/wiki/Network_management_using_DHCPCD )
 
@@ -74,12 +74,20 @@ wpa_lci
 ***
 
 
-**BACKUP**
+**BACKUP CLONE DISK**
 
 ***
 
-[vincseize.net/_FTP/HC_backup.tar.gz](http://vincseize.net/HC_backup.tar.gz)
+dd if=/dev/olddrive of=/dev/newdrive conv=noerror,sync
 
-Dossiers archivés 340 Mo :
+_if you have some badsectors, you can use also dd_rescue_
 
-bin boot etc home lib lib32 lib64 opt root sbin tmp var
+_noerror makes it continue on errors, sync will cause regions that can not be read on olddrive (bad sectors) to be skipped on newdrive as well so the data stays in the same place._
+
+_for speed, you'd usually also add a larger block size, such as bs=1M - however you risk skipping an entire 1MB chunk for a single failing 512byte block. so you should do that only if you have large contiguous regions that failed (I once lost 10% of a drive)._
+
+_In terms of disk stress, it's the best option since dd reads the old dying disk from beginning till end, without using seeks which are stressful to the drive._
+
+_If you're looking for a more aggressive approach, try ddrescue / dd_rescue, however I don't recommend them personally, as they try to re-read faulty regions, stressing the drive even more._
+
+_Stay clear of rsync/cp/partimage on dying drives. Lots of seeks lots of stress, and they can't handle bad sectors. I do not know clonezilla so I can't speak for or against it, if it's more like rsync/cp/partimage than dd, then it would be a bad idea as well._
